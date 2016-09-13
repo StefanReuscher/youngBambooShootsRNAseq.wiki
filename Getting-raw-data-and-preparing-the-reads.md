@@ -3,11 +3,18 @@ The raw RNAseq reads have been deposited at the sequence read archive (<http://t
 
 `fastq-dump --split-3 SRR4209871`
 
-Repeat this for all 20 runs, preferably using some kind of loop structure. Then rename the files according to the metadata to get more intuitive file names.
+Repeat this for all 20 runs, preferably using some kind of loop structure. Then rename the files according to the information found in SRAmetadata in the root of this repo.
 
 
- 
+# Trimming and re-pairing of reads
+After downloading and renaming, for each pair of files the following action are performed:
+1. reads are paired properly and single reads are collected in a separate file
 
-# trimming and re-pairing of reads
+2. reads are quality controlled and trimmed if necessary
+
+3. unpaired reads (those which never had a mate and those which lost their mate during trimming) are collected again
+
+Pairing of reads was performed using Pairfq (https://github.com/sestaton/Pairfq) and trimming was performed using trimmomatic (<http://www.usadellab.org/cms/?page=trimmomatic>)
+
 
 
