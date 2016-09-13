@@ -1,5 +1,5 @@
 # Downloading the raw data
-The raw RNAseq reads have been deposited at the sequence read archive (<http://trace.ncbi.nlm.nih.gov/Traces/sra/>). The relevant accessions (runs) are SRR4209871 to SRR4209890. Each run contains paired end reads from one tissue/replicate. To download the raw reads you can use the SRA download tool (<http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software>). With SRA toolkit in your system's path, downloading a single run resulting in the creation of two fastq files is achieved by running:
+The raw RNAseq reads have been deposited at the sequence read archive (http://trace.ncbi.nlm.nih.gov/Traces/sra/). The relevant accessions (runs) are SRR4209871 to SRR4209890. Each run contains paired end reads from one tissue/replicate. To download the raw reads you can use the SRA download tool (http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software). With SRA toolkit in your system's path, downloading a single run resulting in the creation of two fastq files is achieved by running:
 
 `fastq-dump --split-3 SRR4209871`
 
@@ -14,7 +14,7 @@ After downloading and renaming, for each pair of files the following action are 
 
 3. unpaired reads (those which never had a mate and those which lost their mate during trimming) are collected again
 
-Pairing of reads was performed using Pairfq (https://github.com/sestaton/Pairfq) and trimming was performed using trimmomatic (<http://www.usadellab.org/cms/?page=trimmomatic>)
+Pairing of reads was performed using [Pairfq](https://github.com/sestaton/Pairfq) and trimming was performed using trimmomatic (http://www.usadellab.org/cms/?page=trimmomatic)
 
 
 
