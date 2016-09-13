@@ -1,0 +1,5 @@
+# File preparation
+The output from tophat2 is used to quantify gene expression based on alignments found in the accpeted_hits.bam files. Alignments will be found in separate folders for each tissue/replicate.
+We are using the R package [Rsubread](https://bioconductor.org/packages/release/bioc/html/Rsubread.html) for quantification and [Biostrings](https://bioconductor.org/packages/release/bioc/html/Biostrings.html) for sequence manipulation. Rsubread  requires genomic features (transcripts) to be described in a dataframe. Head over to [bamboo genome database] (http://www.bamboogdb.org/page/download.jsp) again and fetch the file **P.heterocycla-v1.0.CDS-DNA.gz**. Unzip it and put it in your R working directory.
+
+Then run ``
