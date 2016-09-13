@@ -4,7 +4,7 @@
 [[1.2 Aligning the processed reads|2. Aligning the processed reads]]  
 [[1.3 Calculating read counts from tophat2 alignments|3. Calculating read counts from tophat2 alignments]]
 
-##2 From counts to figures
+##2 From counts to biological insights.
 
 [[2.1 PCA and GLM]]
 [[2.2 k-means clustering]]
