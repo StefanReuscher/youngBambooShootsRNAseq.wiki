@@ -1,4 +1,4 @@
-### PCA showed replicate effects.
+### PCA shows replicate effects.
 
 Principal component analysis was used to get a first idea of the transcriptomes in the different tissues. The code to conduct the analyses is found in [PCA_scripts.R](https://github.com/StefanReuscher/youngBambooShootsRNAseq/blob/master/R_scripts/PCA_scripts.R). This file has three sections producing the figures 4A (PCA with data averaged over replicates), figure S1A (PCA with unfitted data) and figure S1B (PCA with fitted data).
 
