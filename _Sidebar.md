@@ -7,9 +7,9 @@
 ##2 From counts to biological insights.
 
 [[2.1 PCA and GLM|PCA and GLM]]  
-[[2.2 k-means clustering]]
-[[2.3 Overrepresenation of gene sets]]
-[[2.4 Differential expression]]
+[[2.2 k-means clustering|k-means clustering]]  
+[[2.3 Overrepresenation of gene sets]]  
+[[2.4 Differential expression]]  
 [[2.5 The datamining app]]
 
 ## Appendix Creating the figures shown Gamuyao _et al._
