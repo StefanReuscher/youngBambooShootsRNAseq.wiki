@@ -1,0 +1,3 @@
+# Performing k-means clustering
+
+k-means based clustering was performed using the MB.ClusterSeq package in R. It expects raw count data as input and employs its own modeling function. The clustering is described in XXX. Since clustering takes a few hours (at least on single processor machine) the output of clustering is included in this repo. It is also used in the datamining app as real-time calculation is not feasible. 
