@@ -1,3 +1,3 @@
 # Performing k-means clustering
 
-k-means based clustering was performed using the [MB.ClusterSeq]( https://CRAN.R-project.org/package=MBCluster.Seq) package. We used GLM-fitted CPM data as the input. The clustering is described in XXX. Since clustering takes a few hours (at least on single processor machine) the output of clustering is included in this repo. It is also used in the datamining app as real-time calculation is not feasible. 
+k-means based clustering was performed using the [MB.ClusterSeq]( https://CRAN.R-project.org/package=MBCluster.Seq) package. We used GLM-fitted CPM data as the input. The clustering is described in XXX. Since clustering takes a few hours (at least on my single processor machine) the output of clustering is included in this repo in the data folder. It is also used in the datamining app as real-time calculation is not feasible.
