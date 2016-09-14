@@ -3,3 +3,5 @@
 The complete workflow can be found in this repo under XXX
 
 First, the raw count data is read into R and edgeR is used to fit a GLM to the count data. Both, replicate and tissue are used as additive factors. The resulting R object y_glmFit is saved and used as the basis for most downstream analysis.
+
+In the next step PCA is used to get a first idea of the transcriptomes in the different tissues. The code to conduct the analyses is found in XXX.R. This file has three sections producing the figures 4A (PCA with data averaged over replicates), figure S1A (PCA with unfitted data) and figure S1B (PCA with fitted data).
