@@ -1,4 +1,3 @@
-# File preparation
 The output from tophat2 is used to quantify gene expression based on alignments found in the _accepeted_hits.bam_ files. Alignments will be found in separate folders for each tissue/replicate.
 We are using the R package [Rsubread](https://bioconductor.org/packages/release/bioc/html/Rsubread.html) for quantification and [Biostrings](https://bioconductor.org/packages/release/bioc/html/Biostrings.html) for making fasta headers parsable. 
 
