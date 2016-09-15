@@ -4,6 +4,6 @@ We are using the R package [Rsubread](https://bioconductor.org/packages/release/
 
 Rsubread  requires genomic features (transcripts) to be described in a dataframe. Head over to [bamboo genome database] (http://www.bamboogdb.org/page/download.jsp) again and fetch the file **P.heterocycla-v1.0.CDS-DNA.gz**. Unzip it and put it in your R working directory. The fasta headers in this file contain information describing the genomic features.
 
-The actual code to quantify transcripts is found in _bamToCounts.R_ in the folder _R_scripts_ in this repo.
+The actual code to quantify transcripts is found in [bamToCounts.R](https://github.com/StefanReuscher/youngBambooShootsRNAseq/blob/master/R_scripts/bamToCounts.R) in the folder _R_scripts_ in this repo.
 
 The concludes the generation of raw count data. Next, the raw counts are used to analyse gene expression in a biological context.
