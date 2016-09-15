@@ -9,8 +9,8 @@
 [[2.1 Initial data exploration|Initial data exploration]]  
 [[2.2 k-means clustering|k-means clustering]]  
 [[2.3 Enrichment in gene sets|Enrichment in gene sets]]  
-[[2.4 Differential expression]]  
-[[2.5 The datamining app]]
+[[2.4 Differential expression|Differential expression]]  
+[[2.5 The datamining app|The datamining app]]
 
 ## Appendix Creating the figures shown Gamuyao _et al._
 
