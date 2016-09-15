@@ -10,4 +10,4 @@ The actual alignment was carried out on the NIG cluster computer. You are invite
 tophat2 -o tophat2_TISSUE_REPLICATE ref/PH_refseq_maskScaf $fwdReads $revReads $singletons
 
 ```
-with $fwdReads $revReads $singletons giving paths to the reads prepared in the previous chapter
+with $fwdReads $revReads $singletons giving paths to the reads prepared in the previous chapter.
