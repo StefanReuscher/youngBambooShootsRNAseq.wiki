@@ -3,7 +3,7 @@ The raw RNAseq reads have been deposited at the [sequence read archive] (http://
 
 `fastq-dump --split-3 SRR4209871`
 
-Repeat this for all 20 runs, preferably using some kind of loop structure. Then rename the files according to the information found in SRAmetadata in the root of this repo. Then all fastq files should be moved to a folder named 1_merged.
+Repeat this for all 20 runs, preferably using some kind of loop structure. Then rename the files according to the information found in _SRAmetadata_ in the root of this repo. Then all fastq files should be moved to a folder named 1_merged.
 
 
 # Trimming and re-pairing of reads
