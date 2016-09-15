@@ -8,6 +8,8 @@ Repeat this for all 20 runs, preferably using some kind of loop structure. Then 
 
 # Trimming and re-pairing of reads
 After downloading and renaming, for each pair of files the following action are performed:
+
+
 1. reads are paired properly and single reads are collected in a separate file
 
 2. reads are quality controlled and trimmed if necessary
