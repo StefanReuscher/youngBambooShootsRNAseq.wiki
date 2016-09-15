@@ -1,5 +1,3 @@
-# Preparing a reference sequence
-
 Prior to alignment a bowtie2 index is created from the reference sequence. Got to the [bamboo genome database](http://www.bamboogdb.org/page/download.jsp) and fetch the file P.heterocycla-v1.0.Scaffold.masked.gz. Unzip it and copy it to a folder named _ref_. Then run:
 
 `bowtie2-build ref/PH_refseq_maskScaf.fa ref/PH_refseq_maskScaf`
